@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Terraform Agent — Basic FastAPI + Ollama
 1. Project Overview
 
@@ -430,3 +431,6 @@ Execute Tool
 Return Result
 
 The next natural enhancement would be replacing the simple if-based routing with an LLM/tool-calling approach and then adding additional Terraform tools such as validate, show, drift, and apply.
+=======
+# Terraform-AI-Agent-Project
+>>>>>>> 383d12f62858470787d9d3e576661b3938542bf0
